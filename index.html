@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Steve - Minecraft Fanpage</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
+</head>
+<img id="steveWalk" src="img/stevegif.gif" alt="Steve caminando">
+<body>
+
+<header>
+    <h1>Steve from Minecraft</h1>
+</header>
+
+<div class="container">
+
+    <div class="gallery">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS_m2Fti2gpg0tcwmdoneY3wyPcr2sErU5xlg&s" class="steve-img">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/b6/Steve%3F_2.png" class="steve-img">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVWwL4CnYS-Ds3n8rVOTkHXaJqKfTScpsOMQ&s" class="steve-img">
+    </div>
+
+    <div class="card">
+        <h2>¿Quién es Steve?</h2>
+        <p>
+            Steve es el avatar principal de Minecraft, creado por Notch en 2009
+            y diseñado para representar al jugador.
+        </p>
+    </div>
+
+ <div class="card">
+    <h2>Habilidades</h2>
+
+    <p class="skill minar">Minar</p>
+    <p class="skill construir">Construir</p>
+    <p class="skill combatir">Combatir</p>
+    <p class="skill crear">Crear</p>
+</div>
+
+<!-- 🎬 VIDEO LOCAL -->
+<div class="video-container">
+    <video controls>
+        <source src="video/steve-domain-expansion.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+    </video>
+</div>
+
+<!-- 📄 DESCRIPCIÓN DEL VIDEO -->
+<div class="card video-description">
+    <h2>Sobre el video</h2>
+    <p>
+        Nos parecio interesante compartir este video con usted, Este video muestra a Steve "Expandiendo su dominio" en el mundo de Minecraft. una animacion que trae conceptos de "Jujutsu kaisen" a "Minecraft"
+    </p>
+</div>
+
+    <button onclick="invocarSteve()" class="minecraft-button">
+        Invocar Steve
+    </button>
+
+</div>
+
+<div id="modalSteve" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="cerrarModal()">&times;</span>
+        <h2>Steve invocado</h2>
+        <p>Has invocado a Steve.</p>
+    </div>
+</div>
+
+<audio id="musicaFondo" loop>
+    <source src="musicafondo.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="sonidoSteve">
+    <source src="ender-portal.mp3" type="audio/mpeg">
+</audio>
+
+<footer class="footer">
+    <h3>Integrantes</h3>
+
+    <div class="integrantes">
+        <p>Valentin Ferreyra</p>
+        <p>Lisandro Herrera</p>
+        <p>Zaira Stajdohar</p>
+    </div>
+
+    <p class="copyright">
+        © 2026 Fan Page Minecraft
+    </p>
+</footer>
+</body>
+</html>

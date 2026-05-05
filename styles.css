@@ -1,0 +1,359 @@
+/* 🔤 FUENTES */
+@font-face {
+    font-family: 'Minecraft';
+    src: url('fonts/Minecraftia-Regular.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Minecrafter';
+    src: url('fonts/Minecrafter.ttf') format('truetype');
+}
+
+/* 🌍 BODY */
+body {
+    margin: 0;
+    font-family: 'Minecraft', Arial, sans-serif;
+    text-align: center;
+    color: white;
+
+    background-image:
+        url("img/suelo.png"),
+        linear-gradient(#87CEEB, #4CAF50);
+
+    background-repeat:
+        repeat-x,
+        no-repeat;
+
+    background-position:
+        bottom,
+        top;
+
+    background-size:
+        auto 200px,
+        cover;
+
+    padding-bottom: 200px;
+}
+
+/* 🧱 HEADER */
+header {
+    background: linear-gradient(#2b2b2b, #1a1a1a);
+    padding: 25px;
+    border-bottom: 4px solid #000;
+}
+
+/* 🟩 TÍTULO MINECRAFT 3D */
+header h1 {
+    font-family: 'Minecrafter', Arial, sans-serif;
+    font-size: 60px;
+    letter-spacing: 2px;
+
+    color: rgb(180, 171, 164);
+
+    /* contorno negro */
+    -webkit-text-stroke: 2px #000;
+
+    /* 💥 PROFUNDIDAD 3D */
+    text-shadow:
+        2px 2px 0 #777,
+        4px 4px 0 #555,
+        6px 6px 0 #333,
+        8px 8px 0 #222,
+        10px 10px 0 #111,
+        12px 12px 0 #000;
+
+    /* sombra general */
+    filter: drop-shadow(0px 10px 0 #111);
+}
+
+/* ✍️ TEXTO */
+h2, p {
+    text-shadow: 3px 3px 0 #000;
+}
+
+/* 📦 CONTENIDO */
+.container {
+    padding: 30px;
+}
+
+/* 🖼️ GALERÍA */
+.gallery {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.steve-img {
+    width: 180px;
+    border-radius: 10px;
+    border: 4px solid white;
+}
+
+/* 📘 TARJETAS */
+.card {
+    background: rgba(0,0,0,0.5);
+    margin: 20px auto;
+    padding: 20px;
+    width: 70%;
+    border-radius: 15px;
+}
+
+/* 🔘 BOTÓN */
+.minecraft-button {
+    background: url("img/boton.png") no-repeat center;
+    background-size: 100% 100%;
+
+    width: 320px;
+    height: 90px;
+
+    border: none;
+    cursor: pointer;
+
+    color: white;
+    font-family: 'Minecraft', Arial, sans-serif;
+    font-size: 20px;
+    text-shadow: 3px 3px 0 #000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 25px auto;
+
+    image-rendering: pixelated;
+    transition: 0.1s;
+}
+
+.minecraft-button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.15);
+}
+
+.minecraft-button:active {
+    transform: scale(0.95);
+    filter: brightness(0.8);
+}
+
+/* 🪟 MODAL */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 999;
+    left: 0;
+    top: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+    background: #111;
+    color: white;
+
+    margin: 15% auto;
+    padding: 20px;
+
+    border-radius: 12px;
+    width: 300px;
+
+    text-align: center;
+    border: 4px solid #555;
+
+    font-family: 'Minecraft', Arial, sans-serif;
+}
+
+.close {
+    color: white;
+    float: right;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* 🧾 FOOTER */
+.footer {
+    background: linear-gradient(#1a1a1a, #0d0d0d);
+    border-top: 4px solid #000;
+    padding: 30px 20px;
+    margin-top: 50px;
+}
+
+/* título */
+.footer h3 {
+    font-family: 'Minecraft', Arial, sans-serif;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 0 #000;
+}
+
+/* lista */
+.integrantes {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.integrantes p {
+    background: rgba(255,255,255,0.1);
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 2px solid white;
+    transition: 0.2s;
+}
+
+/* hover */
+.integrantes p:hover {
+    transform: scale(1.1);
+    background: rgba(255,255,255,0.2);
+}
+
+/* copyright */
+.footer .copyright {
+    margin-top: 20px;
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+/* 🟩 STEVE CAMINANDO */
+#steveWalk {
+    position: fixed;
+    bottom: 140px; /* lo subimos un poco para que no se meta en el suelo */
+    left: -300px;  /* más a la izquierda porque ahora es más grande */
+
+    width: 500px;  /* 🔥 tamaño aumentado */
+
+    image-rendering: pixelated;
+
+    display: none;
+    z-index: 1000;
+
+}
+
+/* animación */
+@keyframes caminarSteve {
+    from {
+        left: -300px;
+    }
+    to {
+        left: 110%;
+    }
+}
+
+.steve-animar {
+    display: block !important;
+    animation: caminarSteve 6s linear forwards;
+}
+
+.video-container video {
+    width: 85%;
+    border-radius: 15px;
+    border: 4px solid white;
+}
+
+/* ☁️ CAPA DE NUBES */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200%; /* más ancho para animar */
+    height: 100%;
+
+    background: url("img/nubes.png") repeat-x;
+    background-size: auto 200px;
+
+    opacity: 0.6;
+
+    animation: moverNubes 60s linear infinite;
+
+    z-index: -1;
+}
+
+/* 🎬 ANIMACIÓN */
+@keyframes moverNubes {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ⚔️ BASE */
+.skill {
+    position: relative;
+    display: inline-block;
+    padding: 10px 25px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* contorno */
+.skill:hover {
+    outline: 3px solid white;
+    background: rgba(255,255,255,0.12);
+}
+
+/* iconos base */
+.skill::before,
+.skill::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%) scale(0);
+
+    width: 40px;
+    height: 40px;
+
+    background-size: contain;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+    transition: 0.2s;
+}
+
+.skill::before {
+    left: -50px;
+}
+
+.skill::after {
+    right: -50px;
+    transform: translateY(-50%) scale(0) rotateY(180deg);
+}
+
+/* aparecer */
+.skill:hover::before {
+    transform: translateY(-50%) scale(1);
+    opacity: 1;
+}
+
+.skill:hover::after {
+    transform: translateY(-50%) scale(1) rotateY(180deg);
+    opacity: 1;
+}
+
+/* 🟩 IMÁGENES POR HABILIDAD */
+
+.minar::before,
+.minar::after {
+    background-image: url("img/pico.png");
+}
+
+.construir::before,
+.construir::after {
+    background-image: url("img/bloque.png");
+}
+
+.combatir::before,
+.combatir::after {
+    background-image: url("img/espada.png");
+}
+
+.crear::before,
+.crear::after {
+    background-image: url("img/crafting.png");
+}
